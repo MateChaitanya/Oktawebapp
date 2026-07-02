@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("OktaWebApp")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+7212a371a83ffeda1210da00effe21a3053685e8")]
 [assembly: System.Reflection.AssemblyProductAttribute("OktaWebApp")]
 [assembly: System.Reflection.AssemblyTitleAttribute("OktaWebApp")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

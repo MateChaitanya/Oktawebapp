@@ -21,5 +21,5 @@ namespace OktaWebApp.Controllers
                 OktaDefaults.MvcAuthenticationScheme
             );
         }
-    }
-}
+    }//Just for testing
+} 
